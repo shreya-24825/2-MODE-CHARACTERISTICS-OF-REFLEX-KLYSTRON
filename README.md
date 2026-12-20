@@ -54,8 +54,13 @@ Mechanical and Electronic Tuning
 Mechanical tuning depends on changing the width of cavity i.e. the effective I capacitance and thus the resonant frequency of the klystron changes. The power output remains same with tuning.
 Electronic tuning refers to change in repeller voltage causing a change in output frequency. However, the power output also changes. A measure of electronic tuning is given by ‘Electronic tuning Sensitivity (ETS)’. This can be determined by taking the slope of the frequency characteristic of the modes.
 
-**Observation: ( Include your own Table relevant to the Experiment)**
-(Paste your Tabulation)
+**Observation:**
+
+<img width="964" height="375" alt="image" src="https://github.com/user-attachments/assets/3a907d27-8e61-4467-ad31-f4bf13a58e81" />
+
+<img width="1183" height="1511" alt="image" src="https://github.com/user-attachments/assets/84cef243-dcb6-4cd1-ad46-b0d727c5e0ef" />
+
+
 
 **CALCULATIONS:**
 
@@ -77,7 +82,8 @@ Electronic tuning refers to change in repeller voltage causing a change in outpu
 13.	Don’t increase the repeller voltage more than -70V (i.e.) it should be between -70V to 270V.
 
     **Result:**
-   	
+   
+   	Thus, the experiment confirms the reflex klystron’s suitability as a reliable, variable-frequency microwave source for laboratory applications.
 			
 			
 			
